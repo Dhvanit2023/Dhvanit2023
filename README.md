@@ -4,7 +4,7 @@
 
 I'm a final-year B.Tech Agricultural Information Technology student who builds end-to-end, production-ready systems — web applications, Android applications, and ML models — often using AI-assisted development workflows to move fast from idea to working software.
 
-I'm interested in end-to-end system creation and problem-solving with a strong focus on security, and I stay active across GitHub, Hugging Face, and Kaggle. Currently exploring roles as a Business Analyst, Web Developer, and AI/ML Engineer.
+I'm interested in end-to-end system creation and problem-solving with a strong focus on security, and I stay active across GitHub, Hugging Face, and Kaggle. Currently exploring roles as a Analyst, Web Developer, and AI/ML Engineer.
 ## 🏆 Leadership & Achievements
 
 - 🥈 **Team Lead — VIBECODETHON Hackathon** (certified by Google Gemini) — led the team to 2nd place
