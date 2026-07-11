@@ -2,8 +2,9 @@
 
 ## 🚀 About Me
 
-I'm a final-year B.Tech Agricultural Information Technology student who builds end-to-end products — full-stack dashboards, applied ML pipelines, and enterprise-style management systems — often using AI-assisted development workflows to move fast from idea to working software. Currently exploring roles as a **Business Analyst**, **Web Developer**, and **AI/ML Engineer**.
+I'm a final-year B.Tech Agricultural Information Technology student who builds end-to-end, production-ready systems — web applications, Android applications, and ML models — often using AI-assisted development workflows to move fast from idea to working software.
 
+I'm interested in end-to-end system creation and problem-solving with a strong focus on security, and I stay active across GitHub, Hugging Face, and Kaggle. Currently exploring roles as a Business Analyst, Web Developer, and AI/ML Engineer.
 ## 🏆 Leadership & Achievements
 
 - 🥈 **Team Lead — VIBECODETHON Hackathon** (certified by Google Gemini) — led the team to 2nd place
@@ -14,7 +15,7 @@ I'm a final-year B.Tech Agricultural Information Technology student who builds e
 |---|---|---|
 | **[Flight Booking System](https://github.com/Dhvanit2023/flightbooking)** | Flight booking platform with search, booking, and management flows — [live demo](http://flight2025.somee.com) | ASP.NET · C# · JavaScript |
 | **College Leave Management System** | Android app for student leave requests and approval workflows | Python · FastAPI · Flutter |
-| **Hostel Management System** | Android app for managing hostel operations and student records | *(add stack here)* |
+| **Hostel Management System** | Android app for managing hostel operations and student records | Python · FastAPI · Flutter |
 
 🔗 More projects on my [GitHub profile](https://github.com/Dhvanit2023) — 17 repositories and counting.
 
