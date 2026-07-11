@@ -34,7 +34,7 @@ I'm interested in end-to-end system creation and problem-solving with a strong f
 | Focus Area | Status |
 |---|---|
 | Full-Stack Dashboard Engineering (ASP.NET / Supabase-Firebase) | 🟢 Active |
-| Applied Machine Learning (Classification, Clustering, NLP) | 🔵 Building |
+| Applied Machine Learning (Classification, Clustering, NLP,Model Train) | 🔵 Building |
 
 ## 📊 GitHub Stats
 
